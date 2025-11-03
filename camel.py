@@ -11,6 +11,8 @@ def instructions():
     """ Display instructions to user """
     print('Enter a sentence to convert it to camelCase format.')
 
+# Please validate here teammate. What do you think about the banner?
+
 def display_banner():
     """ Display program name in banner """
     msg = 'AWSOME camelCaseGenerator PROGRAM'
